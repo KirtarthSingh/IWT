@@ -1,168 +1,181 @@
 <!DOCTYPE html>
-<html lang="en" style="background-color: blanchedalmond;">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Student portal of Chitkara University, Rajpura. View profile, academics, notices, and submit feedback.">
-    <meta name="keywords" content="student portal, college portal, Chitkara University, B.Tech, student login">
-    <meta name="author" content="Kirtarth Singh">
-    <meta name="robots" content="index, follow">
-
-    <title>Student Portal | Chitkara University, Rajpura</title>
-
-    <link rel="icon" type="image/png" href="https://indoglobal.com.np/media/original_images/chitkara_logo.png">
-
-    <link rel="canonical" href="https://www.chitkara.edu.in">
+    <meta http-equiv="X-UA-Compatible" content="ie-edge">
+    <title>College Student Portal</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header>
-        <img src="https://indoglobal.com.np/media/original_images/chitkara_logo.png" alt="Chitkara Logo" width="100">
-        <h1 style="font-style: italic;">Student Portal</h1>
-        <p style="font-family: cursive; color: brown;">Chitkara University, Rajpura</p>
+        <h1>College Student Portal</h1>
+        <p>Welcome to your student dashboard</p>
     </header>
 
-    <nav style="font-style: italic;">
-        <a href="#overview">Home</a> |
-        <a href="#syllabus">Academics</a> |
-        <a href="#notices">Notices</a> |
-        <a href="#request">Requests</a> |
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#profile">Profile</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#attendance">Attendance</a> |
         <a href="#feedback">Feedback</a> |
-        <a href="#faculty">Mentor</a> |
         <a href="#contact">Contact</a>
     </nav>
 
+    <hr>
+
     <main>
 
-        <section id="overview">
-            <h2>Welcome, Kirtarth Singh</h2>
-            <img src="Kirtarth_Singh.png" alt="Kirtarth Singh" width="100">
-            <p style="font-style: italic;">Hello! I am Kirtarth Singh, a BE (Bachelors of Engineering) - Computer Science student at Chitkara University. Use the menu above to view your academics, notices, send requests and give feedback.</p>
-            
+        <section id="home">
+            <h2>Dashboard</h2>
+
+            <p>
+                Welcome, Student! Use the navigation menu to access
+                your courses, attendance, profile and feedback.
+            </p>
+
+            <button type="button">View Notifications</button>
+            <button type="button">View Timetable</button>
         </section>
 
-        <section id="syllabus">
-            <h2>Academics</h2>
+        <section id="profile">
+            <h2>Student Profile</h2>
 
-            <article>
-                <h3>Course: B.Tech Computer Science</h3>
-                <p style="font-style: italic;">Currently studying in [1st Semester / Year-2026] at Chitkara University, Rajpura.</p>
-            </article>
+            <p><strong>Name:</strong> </p>
+            <p><strong>Course:</strong> B.Tech Computer Science and Engineering</p>
+            <p><strong>Year:</strong> First Year</p>
+            <p><strong>Student ID:</strong> CSE2026</p>
 
-            <article>
-                <h3>Attendance</h3>
-                <table border="1">
-                    <tr>
-                        <th>Subject</th>
-                        <th>Classes Held</th>
-                        <th>Classes Attended</th>
-                        <th>Status</th>
-                    </tr>
-                    <tr>
-                        <td>SPC</td>
-                        <td>107</td>
-                        <td>88</td>
-                        <td>Good</td>
-                    </tr>
-                    <tr>
-                        <td>FCS</td>
-                        <td>67</td>
-                        <td>50</td>
-                        <td>Low</td>
-                    </tr>
-                    <tr>
-                        <td>IWT</td>
-                        <td>83</td>
-                        <td>64</td>
-                        <td>Good</td>
-                    </tr>
-                    <tr>
-                        <td>LAC</td>
-                        <td>40</td>
-                        <td>31</td>
-                        <td>Good</td>
-                    </tr>
-                </table>
-            </article>
+            <button type="button">Edit Profile</button>
         </section>
 
-        <section id="notices">
-            <h2>Notices</h2>
-            <ul style="font-style: italic;">
-                <li>Notice 1: CAT-4 & 5 Upcoming!</li>
-                <li>Notice 2: Fee submission last date is 15th December.</li>
-             </ul>
-            <a href="#"><button>Back to Top</button></a>
+        <section id="courses">
+            <h2>My Courses</h2>
+
+            <ul>
+                <li>Programming Fundamentals</li>
+                <li>Web Development</li>
+                <li>Computer Fundamentals</li>
+                <li>Mathematics</li>
+            </ul>
+
+            <button type="button">View Course Details</button>
         </section>
 
-        <section id="request">
-            <h2>Send a Request</h2>
-            <form>
-                <label for="reqtype">Request Type:</label>
-                <select id="reqtype" name="reqtype" required>
-                    <option value="">-- Select Request --</option>
-                    <option value="bonafide">Bonafide Certificate</option>
-                    <option value="idcard">New ID Card</option>
-                    <option value="leave">Leave Application</option>
-                </select>
-                <br>
-                <br>
-                <label for="reqdetails">Details:</label>
-                <br>
-                <textarea id="reqdetails" name="reqdetails" rows="3" cols="40" placeholder="Write your request here" required minlength="10" maxlength="150"></textarea>
-                <br>
-                <br>
-                <button type="submit">Send Request</button>
-            </form>
+        <section id="attendance">
+            <h2>Attendance</h2>
+
+            <table border="1">
+
+                <tr>
+                    <th>Subject</th>
+                    <th>Total Classes</th>
+                    <th>Classes Attended</th>
+                    <th>Attendance</th>
+                </tr>
+
+                <tr>
+                    <td>Programming</td>
+                    <td>107</td>
+                    <td>88</td>
+                    <td>82.24%</td>
+                </tr>
+
+                <tr>
+                    <td>Web Development</td>
+                    <td>83</td>
+                    <td>64</td>
+                    <td>77.11%</td>
+                </tr>
+
+                <tr>
+                    <td>Mathematics</td>
+                    <td>40</td>
+                    <td>31</td>
+                    <td>77.5%</td>
+                </tr>
+
+            </table>
         </section>
 
         <section id="feedback">
+
             <h2>Feedback</h2>
+
             <form>
-                <fieldset>
-                    <legend style="color: brown; font-family: cursive;">Share your feedback</legend>
 
-                    <label for="fname">Full Name:</label>
-                    <input type="text" id="fname" name="fname" placeholder="Enter Full Name" required minlength="3" maxlength="30" pattern="[A-Za-z ]+" title="Only letters and spaces allowed">
-                    <br>
-                    <br>
-                    <label for="femail">Email Address:</label>
-                    <input type="email" id="femail" name="femail" placeholder="xxxxx@-x-mail.com" required>
-                    <br>
-                    <br>
-                    <label for="rating">Rating:</label>
-                    <select id="rating" name="rating" required>
-                        <option value="">-- Select Rating --</option>
-                        <option value="5">Excellent</option>
-                        <option value="4">Good</option>
-                        <option value="3">Average</option>
-                        <option value="2">Poor</option>
-                    </select>
-                    <br>
-                    <br>
-                    <label for="comments">Comments:</label>
-                    <br>
-                    <textarea id="comments" name="comments" rows="4" cols="40" placeholder="Write your feedback here" required minlength="0" maxlength="200"></textarea>
-                    <br>
-                    <br>
-                    <button type="submit">Submit Feedback</button>
-                    <button type="reset">Clear</button>
-                </fieldset>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <br><br>
+
+                <label for="subject">Subject:</label>
+
+                <select id="subject" name="subject">
+                    <option value="course">Course</option>
+                    <option value="faculty">Faculty</option>
+                    <option value="portal">Student Portal</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <br><br>
+
+                <label for="message">Your Feedback:</label>
+                <br>
+
+                <textarea id="message"
+                          name="message"
+                          rows="5"
+                          cols="40"
+                          required></textarea>
+
+                <br><br>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear Form</button>
+
             </form>
+
+            <p>
+                <strong>Feedback Message:</strong>
+                Thank you for your feedback. Your response has been
+                received successfully.
+            </p>
+
         </section>
 
-        <section id="faculty">
-            <h2>Mentor</h2>
-            <p style="font-style: italic;">Dr. Punit Soni, [Professor]</p>
-        </section>
+        <aside>
+
+            <h2>Important Notices</h2>
+
+            <ul>
+                <li>Notice 1: CAT-4 & 5 Upcoming!</li>
+                <li>Notice 2: Fee submission last date is 15th December.</li>
+            </ul>
+
+        </aside>
 
     </main>
 
     <footer id="contact">
-        <h2>Contact Me</h2>
-        <p style="font-style: italic;">Email: <a href="mailto:kirtarth0622.becse26@chitkara.edu.in">kirtarth0622.becse26@chitkara.edu.in</a></p>
-        <p style="font-style: italic;">&copy; 2026 Chitkara University, Rajpura</p>
+
+        <h2>Contact Us</h2>
+
+        <p>Email: studentportal@example.com</p>
+
+        <p>Phone: +91 98765 43210</p>
+
+        <p>&copy; 2026 College Student Portal</p>
+
     </footer>
 
 </body>
+
 </html>
