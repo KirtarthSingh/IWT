@@ -1,0 +1,44 @@
+
+body {
+    font-family: Arial;
+    color: darkblue;
+    }
+
+.student {
+    background-color: lightgray;
+    padding: 20px;
+    }
+
+#name {
+    color: red;
+    font-size: 28px;
+    }
+
+input[type="text"] {
+    border: 2px solid blue;
+    padding: 5px;
+    }
+
+.student p {
+color: darkgreen;
+    }
+
+p {
+    color: black;
+    }
+
+.highlight {
+    color: orange;
+    }
+
+#important {
+    color: purple;
+    }
+
+.student {
+    font-size: 18px;
+    }
+
+.student span {
+    font-weight: bold;
+    }
