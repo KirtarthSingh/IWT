@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+    background-color: lightgray;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+a:hover {
+    color: red;
+}
+
+a:visited {
+    color: purple;
+}
+
+button:hover {
+    background-color: lightgreen;
+}
+
+li:first-child {
+    font-weight: bold;
+}
+
+h2::before {
+    content: "★ ";
+    color: orange;
+}
+
+h2::after {
+    content: " ★";
+    color: orange;
+}
+
+p::first-letter {
+    font-size: 30px;
+    font-weight: bold;
+    color: darkred;
+}
+
+p::after {
+    content: " ✓";
+    color: green;
+}
